@@ -1,0 +1,32 @@
+.subscribe {
+  background-color: #2250fc;
+}
+.subscribe .btn {
+  font-size: 12px;
+}
+.input-group-text {
+  padding: 10px;
+  margin-right: -1px;
+  border-right: 0;
+}
+.footer-content .btn {
+  font-size: 12px;
+  padding: 10px 10px;
+}
+.footer-content p {
+  font-size: 14px;
+}
+.footer-content h3 {
+  word-spacing: 5px;
+}
+.widget-table .nav {
+  display: inline-block;
+}
+.widget-table a {
+  padding: 5px 0;
+  color: #484848;
+}
+.copyright-content {
+  background-color: #eff1f4;
+}
+
